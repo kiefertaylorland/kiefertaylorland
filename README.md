@@ -10,7 +10,7 @@
 <picture><source media="(max-width: 650px)" srcset="./assets/notes-small.svg"><img width="100%" src="./assets/notes.svg" alt="Field notes"></picture>
 <a href="https://blog.kieferland.dev/posts/threat-modeling-agentic-ai-systems/"><picture><source media="(max-width: 650px)" srcset="./assets/threat-small.svg"><img width="100%" src="./assets/threat.svg" alt="Threat modeling agentic AI. What controls help before, during and after a failure?"></picture></a>
 <a href="https://blog.kieferland.dev/posts/access-control-full-response/"><picture><source media="(max-width: 650px)" srcset="./assets/response-small.svg"><img width="100%" src="./assets/response.svg" alt="Inspecting the full response. What did the server send that the page didn’t show?"></picture></a>
-<a href="https://kieferland.dev"><img width="20%" src="./assets/nav0.svg" alt="Website"></a><a href="https://blog.kieferland.dev"><img width="20%" src="./assets/nav1.svg" alt="Writing"></a><a href="https://resume.kieferland.dev"><img width="20%" src="./assets/nav2.svg" alt="Résumé"></a><a href="https://consulting.kieferland.dev/"><img width="20%" src="./assets/nav3.svg" alt="Consulting"></a><a href="https://www.linkedin.com/in/kieferland/"><img width="20%" src="./assets/nav4.svg" alt="LinkedIn"></a>
+<a href="https://kieferland.dev"><img width="20%" src="./assets/nav0.svg" alt="Website"></a><a href="https://blog.kieferland.dev"><img width="20%" src="./assets/nav1.svg" alt="Writing"></a><a href="https://resume.kieferland.dev"><img width="20%" src="./assets/nav2.svg" alt="Résumé"></a><a href="https://kieferland.dev/sample-report/"><img width="20%" src="./assets/nav3.svg" alt="Sample security report"></a><a href="https://www.linkedin.com/in/kieferland/"><img width="20%" src="./assets/nav4.svg" alt="LinkedIn"></a>
 </div>
 
 <details>
@@ -44,6 +44,6 @@ The EVA UI components, typography, and color palette behind my sites and this pr
 
 ---
 
-[Website](https://kieferland.dev) · [Writing](https://blog.kieferland.dev) · [Résumé](https://resume.kieferland.dev) · [Consulting](https://consulting.kieferland.dev/) · [LinkedIn](https://www.linkedin.com/in/kieferland/)
+[Website](https://kieferland.dev) · [Writing](https://blog.kieferland.dev) · [Résumé](https://resume.kieferland.dev) · [Sample report](https://kieferland.dev/sample-report/) · [LinkedIn](https://www.linkedin.com/in/kieferland/)
 
 </details>
